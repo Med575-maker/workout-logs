@@ -29,7 +29,3 @@
 ---
 
 **Main goal:** Use clear logs so progress is easy to review.
-
-## Coaching
-
-- [[Diet Break & 2,500 kcal Higher-Carb Plan]] — 7–14 day recovery and higher-carb plan
