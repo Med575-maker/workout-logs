@@ -16,18 +16,34 @@ Stable machines and cables, a small repeatable workload, and gradual progression
 ## Program rules
 
 - **Warm-up:** 20 minutes of comfortable incline treadmill walking at the start of every gym visit.
-- **Work:** 5 exercises per session, 2 working sets each.
+- **Work:** 5 exercises per session, 3 working sets each.
 - **Reps:** 8–12 controlled reps.
 - **Starting effort:** 3–4 RIR while learning the setup and movement.
 - **Progression:** Once technique is consistent, move toward 2–3 RIR, then generally 1–2 RIR; 0–1 RIR is optional only on safe machine/isolation work after adaptation. No forced reps.
 - **Rest:** Use the times below; rest longer if breathing or technique has not recovered.
-- **Time cap:** About 55–60 minutes including treadmill and equipment changes.
+- **Time cap:** Aim for 60 minutes. With 15 working sets, keep transitions efficient and rest fully; if the session runs long, do not rush reps or cut recovery.
 
 ## The rotation
 
-**A → B → C → D → repeat**
+**A → B → C → REST → D → REST → repeat A**
 
-This is a sequence, not a fixed Monday-to-Sunday split. Complete the next session whenever the client can train. Two gym visits in a week means completing the next two sessions; three visits means completing the next three. A missed day does not reset the order, and there is no need to catch up.
+Suggested weekly rhythm:
+
+| Day | Plan |
+|---|---|
+| Monday | **A — Lower (Glutes + Quads)** |
+| Tuesday | **B — Upper (Back + Shoulders)** |
+| Wednesday | **REST** |
+| Thursday | **C — Lower (Glutes + Hamstrings)** |
+| Friday | **REST** |
+| Saturday | **D — Lower (Glutes + Full Legs)** |
+| Sunday | **REST** |
+
+Keep at least one full rest day between lower C and lower D, and between lower D and the next lower A. This gives the lower body recovery time while keeping the upper session between A and C.
+
+If availability changes, preserve the order but do not cram sessions together: after C, take a full rest day before D; after D, take a full rest day before returning to A. A missed day does not reset the sequence.
+
+
 
 ## Workout A — Lower (Glutes + Quads)
 
@@ -71,9 +87,9 @@ This is a sequence, not a fixed Monday-to-Sunday split. Complete the next sessio
 
 ## Double progression
 
-1. Start with a load that allows **8 clean reps** while keeping 3–4 reps in reserve.
-2. Add reps gradually until both sets reach **12 clean reps**.
-3. Increase the load by the smallest available increment when both sets reach 12 with the planned RIR.
+1. Start with a load that allows **8 clean reps** on all 3 sets while keeping 3–4 reps in reserve.
+2. Add reps gradually until all 3 sets reach **12 clean reps**.
+3. Increase the load by the smallest available increment when all 3 sets reach 12 with the planned RIR.
 4. If form breaks down, reduce the load or stop the set.
 
 ## Nutrition & daily movement
