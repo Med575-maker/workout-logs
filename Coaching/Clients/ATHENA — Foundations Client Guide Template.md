@@ -27,28 +27,27 @@ See [[07 Workout/Programs/ATHENA — Foundations|the full program]] for exercise
 
 ## Four-session rotation
 
-**A → B → C → D → repeat**
+**A → B → C → REST → D → REST → repeat A**
+
+Suggested rhythm: Monday A, Tuesday B, Wednesday rest, Thursday C, Friday rest, Saturday D, Sunday rest.
+
+Keep a full rest day between lower C and lower D, and another full rest day between lower D and the next lower A. If a week is busy, preserve the order and the recovery days rather than squeezing lower sessions together.
 
 1. **A — Lower:** Glutes + quads
 2. **B — Upper:** Back + shoulders
 3. **C — Lower:** Glutes + hamstrings
 4. **D — Lower:** Glutes + full legs
 
-This is a continuous sequence, not a fixed Monday-to-Sunday split.
-
-- 2 gym visits in a week: complete the next 2 sessions.
-- 3 gym visits in a week: complete the next 3 sessions.
-- 4 gym visits in a week: complete all 4 sessions.
-- If a session is missed, continue with the next one; do not restart the rotation.
+The rotation is flexible, but recovery spacing is important. Do not train lower C and lower D on consecutive days, or lower D and the next lower A on consecutive days. If a session is missed, continue with the next workout after the required rest; do not cram sessions together.
 
 ## Session rules
 
 - 20-minute comfortable incline treadmill walk at the start of every gym visit.
-- 5 exercises per session, 2 working sets each.
+- 5 exercises per session, 3 working sets each.
 - 8–12 controlled reps.
 - Start around 3–4 RIR while learning technique.
 - Gradually progress only when movement quality and recovery are consistent.
-- Keep each session within approximately 60 minutes.
+- Aim for approximately 60 minutes, but do not rush sets or shorten rest just to meet the time cap.
 
 ## Nutrition & daily movement
 
