@@ -1,0 +1,63 @@
+# .github/workflows/program-guides.yml (from vault-kit/ of the FORGE repository)
+# Makes a PDF next to every program guide when its note changes, and saves it here. FORGE shows that PDF to the clients of the program.
+name: Program guides
+
+on:
+  push:
+    paths:
+      # ----------------------------------------------------------------
+      # THE FOLDER WITH THE GUIDES. This line is the only setting.
+      - 'Coaching/Clients/**/*.md'
+      # ----------------------------------------------------------------
+      # Pictures, wherever they are in the vault, and the kit itself.
+      # PDFs are not in this list, so saving them does not start the job again.
+      - '**.png'
+      - '**.PNG'
+      - '**.jpg'
+      - '**.JPG'
+      - '**.jpeg'
+      - '**.webp'
+      - '**.gif'
+      - '**.svg'
+      - '.forge/**'
+      - '.github/workflows/program-guides.yml'
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Make all PDFs again
+        type: boolean
+        default: false
+
+# The job may read and save files of this vault, and nothing else.
+permissions:
+  contents: write
+
+# One at a time. A second change waits, and then finds the newest notes.
+concurrency:
+  group: program-guides
+  cancel-in-progress: false
+
+jobs:
+  pdf:
+    # Only on the main branch of the vault.
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # Only git, Node and Chrome, which are on GitHub's computer already: no actions or packages from others in a private vault.
+      - name: Make the PDFs
+        shell: bash
+        env:
+          TOKEN: ${{ github.token }}
+          MAKE_ALL: ${{ inputs.all }}
+        run: |
+          key=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
+          echo "::add-mask::$key"
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0="http.$GITHUB_SERVER_URL/.extraheader" GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $key"
+          unset TOKEN key
+          git clone --quiet --filter=blob:none --single-branch --branch "$GITHUB_REF_NAME" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" .
+          if [ ! -f .forge/guide-pdf.mjs ]; then
+            echo "::error title=Program guides::The folder .forge is not in the vault yet. Add it, then start this job again."
+            exit 1
+          fi
+          node .forge/guide-pdf.mjs
