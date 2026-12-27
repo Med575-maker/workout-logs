@@ -23,9 +23,12 @@ Warm up 3 minutes easy cardio and 1–2 light sets of the first exercise.
 |---|---:|---:|---:|---:|---|
 | [Pulldown](https://musclewiki.com/exercises/lats/machine) | 2 | 8–12 | 90s | 3–4 | Pull elbows down. |
 | [Seated cable row](https://musclewiki.com/exercise/machine-seated-cable-row) | 2 | 8–12 | 90s | 3–4 | Keep torso steady. |
-| [Lateral raise](https://musclewiki.com/exercise/seated-lateral-raise) | 2 | 10–12 | 60s | 3–4 | Raise without swinging. |
+| [Lateral raise](https://musclewiki.com/exercise/seated-lateral-raise) | 2 | 10–12 | 60s | 3–4 | Direct side-delt work; raise without swinging. |
 | [Chest press](https://musclewiki.com/exercise/machine-chest-press) | 2 | 8–12 | 90s | 3–4 | Keep back supported. |
-| [Seated overhead press](https://musclewiki.com/fr-fr/exercise/smith-machine-seated-overhead-press) | 2 | 8–12 | 90s | 3–4 | Keep ribs down. |
+| [Cable curls](https://musclewiki.com/exercise/cable-curl) | 2 | 10–12 | 60s | 3–4 | Direct biceps work. Superset with V-bar pushdowns. |
+| [Cable triceps pushdown (V-bar)](https://musclewiki.com/exercise/cable-triceps-pushdown-v-bar) | 2 | 10–12 | 60s | 3–4 | Direct triceps work. Superset with cable curls. |
+
+Perform the last two exercises as a superset: curls, then pushdowns, then rest 60 seconds. Repeat for 2 rounds. The lateral raise is the direct shoulder isolation; the chest press also trains the front delts indirectly.
 
 ## Lower B
 | Exercise | Sets | Reps | Rest | RIR | Cue |
