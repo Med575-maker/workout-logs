@@ -409,7 +409,11 @@ function draw(nodes, doc) {
     if (b.type === 'rule') return '<hr>';
     if (b.type === 'heading') { const h = b.html ?? inline(b.text, b.n, doc), level = Math.min(6, b.level + doc.lower); return `<h${level} id="${b.id}"${dirAttr(h)}>${amounts(h)}</h${level}>`; }
     if (b.type === 'code') {
-      if (LIVE.has(b.lang)) { doc.warn(b.n, `This "${b.lang}" block only works inside Obsidian and is left out.`); return ''; }
+      if (LIVE.has(b.lang)) {
+        // Dynamic Obsidian blocks cannot be executed in a standalone PDF. Keep their source visible rather than silently dropping content.
+        doc.warn(b.n, `This "${b.lang}" block is Obsidian-only; its source is shown because the PDF cannot evaluate it.`);
+        return `<div class="obsidian-source"><p class="name">Obsidian-only block: ${esc(b.lang)}</p><pre dir="ltr"><code>${esc(b.text)}</code></pre></div>`;
+      }
       return `<pre dir="ltr"><code>${esc(b.text)}</code></pre>`;
     }
     if (b.type === 'quote') { const inner = draw(b.body, doc); return `<blockquote${dirAttr(inner)}>${inner}</blockquote>`; }
