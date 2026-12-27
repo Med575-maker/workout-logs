@@ -54,11 +54,11 @@ Counts are direct working sets. Compound overlap is not double-counted. “Fatig
 
 ## Optimized Program (At a Glance)
 
-**Schedule:** Monday Torso A; Tuesday Limbs A; Wednesday rest; Thursday Torso B; Friday Limbs B; weekend rest.
+**Schedule:** Monday Upper A; Tuesday Lower A; Wednesday rest; Thursday Upper B; Friday Lower B; weekend rest.
 
 **Default execution:** 2–3 second controlled eccentric; no bouncing; strong controlled concentric. Compounds generally 1–2 RIR; stable isolations 0–1 RIR on the final set if joints feel good. Rest 2–3 minutes for compounds and 90–120 seconds for isolations. Use double progression: reach the top of the rep range on all sets at the target RIR before adding load.
 
-### Torso A — back, delts, arms; chest last
+### Upper A — back, delts, arms; chest last
 
 | Exercise | Sets | Reps | Rest | RIR | Notes |
 |---|---:|---:|---:|---:|---|
@@ -72,7 +72,7 @@ Counts are direct working sets. Compound overlap is not double-counted. “Fatig
 | V-bar pushdown | 1 | 8–12 | 90 sec | 1 | Stable wrist |
 | Machine chest press | 2 | 8–12 | 2 min | 2 | Chest maintenance; last |
 
-### Limbs A — quad emphasis
+### Lower A — quad emphasis
 
 | Exercise | Sets | Reps | Rest | RIR | Notes |
 |---|---:|---:|---:|---:|---|
@@ -83,7 +83,7 @@ Counts are direct working sets. Compound overlap is not double-counted. “Fatig
 | Standing calf raise | 3 | 8–12 | 90 sec | 1 | Full stretch and plantarflexion |
 | Cable crunch | 2 | 10–15 | 90 sec | 1 | Curl ribs toward pelvis |
 
-### Torso B — back, delts, arms; chest last
+### Upper B — back, delts, arms; chest last
 
 | Exercise | Sets | Reps | Rest | RIR | Notes |
 |---|---:|---:|---:|---:|---|
@@ -97,7 +97,7 @@ Counts are direct working sets. Compound overlap is not double-counted. “Fatig
 | V-bar pushdown | 1 | 8–12 | 90 sec | 1 | Controlled lockout |
 | Cable chest fly | 2 | 10–15 | 90 sec | 2 | Chest maintenance |
 
-### Limbs B — hamstring / glute emphasis
+### Lower B — hamstring / glute emphasis
 
 | Exercise | Sets | Reps | Rest | RIR | Notes |
 |---|---:|---:|---:|---:|---|
@@ -152,7 +152,7 @@ Actions below cover every distinct exercise slot in the eight source workouts. �
 ### Workout 4 — Lower / hamstring-glute emphasis
 
 27. **Seated leg curl — KEPT, DOSAGE_ADJUSTED.** Original: 3×8 plus drop set. New: 3×8–12 straight sets. Hip flexion lengthens biarticular hamstrings; removes intensity extension for cleaner progression.
-28. **High/wide leg press — SWAPPED.** Original: 3×12. New: RDL work in Limbs A; leg press retained in Limbs B. Adds a distinct hip-hinge stimulus rather than repeating press patterns. Trade-off: RDL has greater bracing demand.
+28. **High/wide leg press — SWAPPED.** Original: 3×12. New: RDL work in Lower A; leg press retained in Lower B. Adds a distinct hip-hinge stimulus rather than repeating press patterns. Trade-off: RDL has greater bracing demand.
 29. **Walking lunge — SWAPPED.** Original: 3 sets of 10 steps each direction (set definition unclear). New: leg press / stable alternative. Reduces balance and conditioning limits. Trade-off: less unilateral coordination and stability.
 30. **Barbell stiff-leg deadlift — SWAPPED.** Original: 3×8. New: RDL, 2×8–10. Controlled knee bend and repeatable hinge ROM. Trade-off: less straight-knee emphasis.
 31. **Seated calf raise — KEPT.** Original: 3×10. New: 3×10–15. Retains bent-knee soleus bias.
