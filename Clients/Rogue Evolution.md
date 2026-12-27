@@ -34,7 +34,7 @@ Perform the last two exercises as a superset: curls, then pushdowns, then rest 6
 | Exercise | Sets | Reps | Rest | RIR | Cue |
 |---|---:|---:|---:|---:|---|
 | [Machine hip thrust](https://musclewiki.com/exercise/machine-plate-loaded-hip-thrust) | 2 | 8–12 | 90s | 3–4 | Squeeze glutes at top. |
-| [Leg press](https://musclewiki.com/exercise/machine-horizontal-leg-press) | 2 | 8–12 | 90s | 3–4 | Keep whole foot on plate. |
+| [Leg press](https://musclewiki.com/exercise/machine-horizontal-leg-press) | 2 | 8–12 | 90s | 3–4 | Use a comfortable depth and keep hips supported. |
 | [Seated leg curl](https://musclewiki.com/exercises/hamstrings/machine) | 2 | 8–12 | 60s | 3–4 | Return slowly. |
 | [Cable kickback](https://musclewiki.com/exercise/cable-standing-glute-kickback) | 2 | 10–12/leg | 60s | 3–4 | Keep hips square. |
 | [Leg extension](https://musclewiki.com/exercise/machine-leg-extension) | 2 | 10–12 | 60s | 3–4 | Keep hips down. |
