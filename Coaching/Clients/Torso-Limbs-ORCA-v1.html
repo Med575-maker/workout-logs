@@ -158,6 +158,65 @@ th,td{border-color:color-mix(in srgb,var(--line,#b8aaa3) 45%,transparent)!import
  .hero,.metric,.exercise,.notes,.sec,.panel,.card,.section{box-shadow:none!important}
 }
 
+
+/* ORCA QUIET MOBILE FIX — remove stacked comic borders */
+:root{--shadow:none!important}
+.hero,.metric,.exercise,.notes,.banner,.note{
+ border:1px solid color-mix(in srgb,var(--line) 48%,transparent)!important;
+ border-radius:12px!important;
+ box-shadow:none!important;
+}
+.hero{
+ background:var(--panel)!important;
+ padding:22px!important;
+}
+.banner{
+ background:transparent!important;
+ border:0!important;
+ border-left:3px solid var(--accent)!important;
+ border-radius:0!important;
+ padding:10px 14px!important;
+}
+.exercise{
+ background:var(--panel)!important;
+ padding:13px!important;
+ gap:12px!important;
+}
+.metric{background:var(--panel)!important}
+.notes{background:transparent!important;border:0!important;padding:0!important}
+.note{
+ background:var(--panel)!important;
+ border:0!important;
+ border-left:2px solid color-mix(in srgb,var(--accent) 65%,transparent)!important;
+ border-radius:0 8px 8px 0!important;
+}
+.pill,.tag{
+ border:1px solid color-mix(in srgb,var(--line) 35%,transparent)!important;
+ border-radius:999px!important;
+}
+.num{
+ border:0!important;
+ border-radius:7px!important;
+}
+.btn,.tab{
+ border:1px solid color-mix(in srgb,var(--line) 55%,transparent)!important;
+ border-radius:9px!important;
+ box-shadow:none!important;
+}
+.tab.active{border-color:var(--accent)!important}
+@media(max-width:650px){
+ .app{padding:14px 14px 36px!important}
+ .hero{padding:18px!important;border-radius:12px!important}
+ .metric{padding:11px!important;border-radius:10px!important}
+ .tabs{gap:7px!important}
+ .tab{padding:9px 10px!important}
+ .banner{margin:12px 0!important}
+ .list{gap:7px!important}
+ .exercise{padding:11px!important;border-radius:10px!important}
+ .notes{margin-top:18px!important}
+ .notegrid{gap:7px!important}
+}
+
 </style></head><body><div class="app">
 <header class="top"><div class="brand">◈ ORCA TRAINING SYSTEM</div><button class="btn" onclick="window.print()">Print / Save PDF</button></header>
 <section class="hero"><div class="eyebrow">Active training split · revision 2</div><h1>Torso <span style="color:#c4b5fd">/</span> Limbs</h1><p>Four focused sessions. Low-volume prescriptions, clear exercise order, and a dark violet training interface.</p><div class="pills"><span class="pill">ORCA v1</span><span class="pill">4 sessions</span><span class="pill">6–10 rep focus</span><span class="pill">Updated 24 Dec 2026</span></div></section>
