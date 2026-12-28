@@ -170,6 +170,10 @@ th,td{border-color:color-mix(in srgb,var(--line,#b8aaa3) 45%,transparent)!import
  .hero,.metric,.exercise,.notes,.sec,.panel,.card,.section{box-shadow:none!important}
 }
 
+
+/* SUBTLE DARKER PALETTE — preserve warm muted identity */
+:root{--bg:#ddd4c2!important;--panel:#eee5d3!important;--panel2:#d9cdb9!important;--line:#756b5e!important}
+:root[data-theme=dark]{--bg:#20231f!important;--panel:#2a2e28!important;--panel2:#353a32!important;--line:#596052!important}
 </style></head>
 <body><header><div class="wrap top"><div class="brand">COACHING CLIENT GUIDE</div><div class="tools"><button class="btn" id="theme">Light / Dark</button><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div></div></header>
 <main class="wrap"><div class="hero"><div class="eyebrow">Client programme</div><h1 id="pageTitle"></h1><p id="intro"></p><div class="meta" id="metadata"></div></div><div class="tabs" id="tabs"></div><div id="content"></div>
