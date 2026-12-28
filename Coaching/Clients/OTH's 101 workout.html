@@ -72,6 +72,55 @@ input,textarea{background:var(--panel)!important;color:var(--text)!important;bor
  .coach-cue-row td{background:#f1eee6!important;color:#222!important}
 }
 
+
+/* MOBILE FULL-WIDTH LAYOUT — fit content to the device viewport */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{-webkit-text-size-adjust:100%;overflow-wrap:anywhere}
+.wrap,main,.app,.container,.content,.page,.shell{width:100%;max-width:100%;min-width:0}
+img,video,svg,canvas,iframe{max-width:100%}
+h1,h2,h3,h4,p,li,td,th,a,button{overflow-wrap:anywhere;word-break:normal}
+@media(max-width:700px){
+ .wrap{padding-left:12px!important;padding-right:12px!important}
+ main{padding-top:18px!important;padding-bottom:32px!important}
+ .app{padding:14px 12px 34px!important}
+ .hero{padding:16px 0 18px!important;margin-bottom:16px!important}
+ h1{font-size:clamp(25px,8vw,38px)!important;line-height:1.08!important}
+ h2{font-size:clamp(20px,6vw,26px)!important}
+ .section,.sec,.panel,.card,.exercise,.notes,.metric{width:100%;max-width:100%;min-width:0;padding:13px!important;margin:10px 0!important}
+ .section-title{flex-wrap:wrap}
+ .top{width:100%;flex-wrap:wrap;align-items:center!important;gap:8px!important}
+ .brand{max-width:100%;font-size:10px!important}
+ .tools{max-width:100%;gap:6px!important}
+ .btn,.tab,.preset{max-width:100%;white-space:normal}
+ .tabs{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+ .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .notegrid{grid-template-columns:minmax(0,1fr)!important}
+ #sessions,.session{width:100%;max-width:100%;min-width:0}
+ .table-scroll{width:100%;max-width:100%;min-width:0;overflow:visible!important;border:0!important;border-radius:0!important}
+ .table-scroll table,table{width:100%!important;min-width:0!important;max-width:100%!important;table-layout:fixed}
+ .table-scroll table{margin:0!important}
+ .table-scroll thead,table thead{display:none!important}
+ .table-scroll tbody,table tbody{display:block;width:100%}
+ .table-scroll tbody tr,table tbody tr{display:block;width:100%;min-width:0;margin:10px 0;padding:8px 10px;background:var(--panel)!important;border:1.5px solid var(--line)!important;box-shadow:2px 2px 0 #292a2918}
+ .table-scroll tbody td,table tbody td{display:grid;grid-template-columns:minmax(78px,30%) minmax(0,1fr);gap:8px;width:100%;min-width:0;padding:8px 2px!important;border-bottom:1px solid var(--line)!important;align-items:start}
+ .table-scroll tbody td:last-child,table tbody td:last-child{border-bottom:0!important}
+ .table-scroll tbody td:before,table tbody td:before{content:attr(data-label);font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+ .coach-cue-row td{display:block!important}
+ .coach-cue-row td:before{content:none!important}
+ .coach-cue{display:block}
+ .coach-cue b{display:block;margin-bottom:4px}
+ .exercise-log{min-width:0;padding:7px!important}
+ .setline{grid-template-columns:22px repeat(3,minmax(0,1fr)) 20px!important;gap:3px!important}
+ .setline input:not([type=checkbox]){min-width:0;width:100%;padding:6px 2px!important;font-size:11px!important}
+ .timerrow{align-items:flex-start}
+ .footer{overflow-wrap:anywhere}
+}
+@media(max-width:380px){
+ .table-scroll tbody td,table tbody td{grid-template-columns:minmax(66px,27%) minmax(0,1fr);gap:6px}
+ .section,.sec,.panel,.card,.exercise,.notes,.metric{padding:11px!important}
+ .btn{padding:6px 7px!important;font-size:10px!important}
+}
+
 </style></head>
 <body><header><div class="wrap top"><div class="brand">COACHING CLIENT GUIDE</div><div class="tools"><button class="btn" id="theme">Light / Dark</button><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div></div></header>
 <main class="wrap"><div class="hero"><div class="eyebrow">Client programme</div><h1 id="pageTitle"></h1><p id="intro"></p><div class="meta" id="metadata"></div></div><div class="tabs" id="tabs"></div><div id="content"></div>
@@ -88,7 +137,7 @@ function inline(s){s=esc(s);const tick=String.fromCharCode(96);s=s.replace(new R
 function isTableLine(s){return /^\s*\|.*\|\s*$/.test(s)}
 function splitRow(s){return s.trim().replace(/^\|/,"").replace(/\|$/,"").split("|").map(x=>x.trim())}
 function parseFrontmatter(md){if(!md.startsWith("---\n"))return {body:md,meta:[]};const end=md.indexOf("\n---",4);if(end<0)return {body:md,meta:[]};const front=md.slice(4,end).split("\n").filter(Boolean);return {body:md.slice(end+4).trim(),meta:front.map(x=>x.replace(/^([^:]+):\s*/,"$1: "))};}
-function tableHTML(lines,sectionId,tableIndex){const headers=splitRow(lines[0]);const rows=lines.slice(2).map(splitRow);const exerciseIndex=headers.findIndex(h=>/exercise|exercice/i.test(h));const setsIndex=headers.findIndex(h=>/^sets?$/i.test(h));const repsIndex=headers.findIndex(h=>/^reps?$/i.test(h));const combinedIndex=headers.findIndex(h=>/sets\\s*[×x]\\s*reps/i.test(h));const isExercise=exerciseIndex>=0;let out='<div class="table-scroll"><table><thead><tr>'+headers.map(h=>'<th>'+inline(h)+'</th>').join("")+(isExercise?'<th class="print-hide">Training log</th>':'')+'</tr></thead><tbody>';rows.forEach((row,i)=>{out+='<tr>'+headers.map((h,j)=>'<td>'+(row[j]?inline(row[j]):"")+'</td>').join("");if(isExercise){let count=setsIndex>=0?parseInt(row[setsIndex],10):(combinedIndex>=0?parseInt(row[combinedIndex],10):2);if(!Number.isFinite(count)||count<1||count>10)count=2;const id=sectionId+"_t"+tableIndex+"_e"+i;out+='<td class="print-hide"><div class="exercise-log"><button class="log-toggle" data-log="'+id+'">＋ Log sets</button><div class="log-sets" id="'+id+'">';for(let n=0;n<count;n++){const item=DATA[id]&&DATA[id][n]||{};out+='<div class="setline" data-log="'+id+'" data-set="'+n+'"><span>S'+(n+1)+'</span><input data-field="load" aria-label="Load" placeholder="kg" value="'+esc(item.load||"")+'"><input data-field="reps" aria-label="Reps" placeholder="reps" value="'+esc(item.reps||"")+'"><input data-field="rir" aria-label="RIR or notes" placeholder="RIR / note" value="'+esc(item.rir||"")+'"><input type="checkbox" data-field="done" aria-label="Set complete" '+(item.done?"checked":"")+'></div>';}out+='</div></div></td>';}out+='</tr>';});return out+'</tbody></table></div>';}
+function tableHTML(lines,sectionId,tableIndex){const headers=splitRow(lines[0]);const rows=lines.slice(2).map(splitRow);const exerciseIndex=headers.findIndex(h=>/exercise|exercice/i.test(h));const setsIndex=headers.findIndex(h=>/^sets?$/i.test(h));const repsIndex=headers.findIndex(h=>/^reps?$/i.test(h));const combinedIndex=headers.findIndex(h=>/sets\\s*[×x]\\s*reps/i.test(h));const isExercise=exerciseIndex>=0;let out='<div class="table-scroll"><table><thead><tr>'+headers.map(h=>'<th>'+inline(h)+'</th>').join("")+(isExercise?'<th class="print-hide">Training log</th>':'')+'</tr></thead><tbody>';rows.forEach((row,i)=>{out+='<tr>'+headers.map((h,j)=>'<td data-label="'+esc(h)+'">'+(row[j]?inline(row[j]):"")+'</td>').join("");if(isExercise){let count=setsIndex>=0?parseInt(row[setsIndex],10):(combinedIndex>=0?parseInt(row[combinedIndex],10):2);if(!Number.isFinite(count)||count<1||count>10)count=2;const id=sectionId+"_t"+tableIndex+"_e"+i;out+='<td class="print-hide"><div class="exercise-log"><button class="log-toggle" data-log="'+id+'">＋ Log sets</button><div class="log-sets" id="'+id+'">';for(let n=0;n<count;n++){const item=DATA[id]&&DATA[id][n]||{};out+='<div class="setline" data-log="'+id+'" data-set="'+n+'"><span>S'+(n+1)+'</span><input data-field="load" aria-label="Load" placeholder="kg" value="'+esc(item.load||"")+'"><input data-field="reps" aria-label="Reps" placeholder="reps" value="'+esc(item.reps||"")+'"><input data-field="rir" aria-label="RIR or notes" placeholder="RIR / note" value="'+esc(item.rir||"")+'"><input type="checkbox" data-field="done" aria-label="Set complete" '+(item.done?"checked":"")+'></div>';}out+='</div></div></td>';}out+='</tr>';});return out+'</tbody></table></div>';}
 function renderMarkdown(md){const lines=md.split(/\r?\n/);let html="",i=0,section=0,insideSection=false;while(i<lines.length){let trim=lines[i].trim();if(!trim){i++;continue;}if(/^#{1,6}\s/.test(trim)){const level=trim.match(/^#+/)[0].length,title=trim.replace(/^#+\s*/,"");if(level===2){section++;html+='<section class="section" data-section="'+section+'"><div class="section-title"><h2>'+inline(title)+'</h2><span class="chip">SECTION '+section+'</span></div>';insideSection=true;}else if(level===1){if(insideSection){html+='</section>';insideSection=false;}html+='<h2>'+inline(title)+'</h2>';}else html+='<h'+level+'>'+inline(title)+'</h'+level+'>';i++;continue;}if(isTableLine(trim)){const rows=[];while(i<lines.length&&isTableLine(lines[i].trim()))rows.push(lines[i++]);html+=tableHTML(rows,"s"+Math.max(1,section),i);continue;}if(/^>\s?/.test(trim)){const q=[];while(i<lines.length&&/^\s*>/.test(lines[i]))q.push(lines[i++].replace(/^\s*>\s?/,""));html+='<blockquote>'+q.map(x=>'<p>'+inline(x)+'</p>').join("")+'</blockquote>';continue;}if(/^(\-|\*)\s+/.test(trim)||/^\d+\.\s+/.test(trim)){const ordered=/^\d+\./.test(trim),tag=ordered?"ol":"ul";html+='<'+tag+'>';while(i<lines.length&&(/^\s*(\-|\*)\s+/.test(lines[i])||/^\s*\d+\.\s+/.test(lines[i]))){let item=lines[i++].trim().replace(/^(\-|\*|\d+\.)\s+/,"");if(/^\[[ xX]\]\s*/.test(item)){const checked=/^\[[xX]\]/.test(item);item=item.replace(/^\[[ xX]\]\s*/,"");const cid="check_"+section+"_"+i;html+='<li class="check"><input type="checkbox" data-check="'+cid+'" '+(checked?"checked":"")+'> <span>'+inline(item)+'</span></li>';}else html+='<li>'+inline(item)+'</li>';}html+='</'+tag+'>';continue;}if(/^---+$/.test(trim)){html+='<hr style="border:0;border-top:1px solid var(--line);margin:20px 0">';i++;continue;}const para=[];while(i<lines.length&&lines[i].trim()&&!/^#{1,6}\s/.test(lines[i].trim())&&!isTableLine(lines[i].trim())&&!/^>/.test(lines[i].trim())&&!/^(\-|\*)\s+/.test(lines[i].trim())&&!/^\d+\.\s+/.test(lines[i].trim())&&!/^---+$/.test(lines[i].trim()))para.push(lines[i++].trim());html+='<p>'+para.map(inline).join(" ")+'</p>';}if(insideSection)html+='</section>';return html;}
 function download(name,text,type){const a=document.createElement("a"),u=URL.createObjectURL(new Blob([text],{type}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);}
 function save(){localStorage.setItem(KEY,JSON.stringify(DATA));}
