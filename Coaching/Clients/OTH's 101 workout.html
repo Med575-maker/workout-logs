@@ -121,6 +121,55 @@ h1,h2,h3,h4,p,li,td,th,a,button{overflow-wrap:anywhere;word-break:normal}
  .btn{padding:6px 7px!important;font-size:10px!important}
 }
 
+
+/* QUIET READING STYLE — minimal borders, calm spacing */
+:root{
+ --shadow:none!important;
+}
+.hero,.metric,.exercise,.notes,.timer,.sec,.banner,.note,.tabs,.tab,.card,.panel,
+.section,.notegrid,.session,.session-card,.day-card,.workout-card{
+ box-shadow:none!important;
+}
+.hero,.metric,.exercise,.notes,.timer,.sec,.banner,.note,.card,.panel,
+.section,.notegrid,.session,.session-card,.day-card,.workout-card{
+ border-color:color-mix(in srgb,var(--line,#b8aaa3) 58%,transparent)!important;
+}
+.section,.sec,.panel,.card,.exercise,.notes,.metric,.session,.session-card,.day-card,.workout-card{
+ border-radius:10px!important;
+}
+table{border:0!important;box-shadow:none!important}
+th,td{border-color:color-mix(in srgb,var(--line,#b8aaa3) 45%,transparent)!important}
+.btn,.tab,.preset,.log-toggle,button{
+ box-shadow:none!important;
+}
+@media(max-width:700px){
+ .section,.sec,.panel,.card,.exercise,.notes,.metric,.session,.session-card,.day-card,.workout-card{
+   border-width:1px!important;
+   border-radius:10px!important;
+ }
+ .table-scroll{border:0!important;box-shadow:none!important}
+ .table-scroll tbody tr,table tbody tr{
+   border:0!important;
+   border-bottom:1px solid color-mix(in srgb,var(--line,#b8aaa3) 48%,transparent)!important;
+   box-shadow:none!important;
+   border-radius:0!important;
+   margin:7px 0!important;
+   background:transparent!important;
+ }
+ .table-scroll tbody td,table tbody td{
+   border-bottom:1px solid color-mix(in srgb,var(--line,#b8aaa3) 30%,transparent)!important;
+ }
+ .table-scroll tbody td:last-child,table tbody td:last-child{border-bottom:0!important}
+ .exercise-log,.log-sets{
+   box-shadow:none!important;
+   border:0!important;
+   border-radius:8px!important;
+ }
+}
+@media print{
+ .hero,.metric,.exercise,.notes,.sec,.panel,.card,.section{box-shadow:none!important}
+}
+
 </style></head>
 <body><header><div class="wrap top"><div class="brand">COACHING CLIENT GUIDE</div><div class="tools"><button class="btn" id="theme">Light / Dark</button><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div></div></header>
 <main class="wrap"><div class="hero"><div class="eyebrow">Client programme</div><h1 id="pageTitle"></h1><p id="intro"></p><div class="meta" id="metadata"></div></div><div class="tabs" id="tabs"></div><div id="content"></div>
