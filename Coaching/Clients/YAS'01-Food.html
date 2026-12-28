@@ -15,6 +15,63 @@ table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13px}th,td{tex
 .footer{margin-top:35px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:11px}.timer{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:18px 0}.timerrow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.clock{font-size:30px;font-weight:950;font-variant-numeric:tabular-nums}.presets{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}.preset{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:11px}.preset.active{background:var(--accent);color:var(--accentText)}
 @media(max-width:650px){.wrap{padding:0 14px}.top{align-items:flex-start;padding:12px 0}.tools{justify-content:flex-end}.btn{padding:7px 9px;font-size:11px}.section{padding:16px}.setline{grid-template-columns:25px repeat(3,minmax(45px,1fr)) 22px;gap:4px}.setline input:not([type=checkbox]){font-size:11px}}
 @media print{:root,:root[data-theme=light]{color-scheme:light;--bg:#fff;--panel:#fff;--panel2:#f4f4f4;--text:#111;--muted:#555;--line:#ddd;--accent:#333;--accentText:#fff}body{background:#fff;color:#111;font-size:10pt}header,.tabs,.timer,.print-hide,.log-toggle{display:none!important}.wrap{max-width:none;padding:0}main{padding:0}.hero{padding:10px 0}.hero h1{font-size:30pt}.section,.section[hidden]{display:block!important;box-shadow:none;break-inside:avoid;margin:12px 0;padding:15px}.section-title h2{font-size:18pt}.log-sets{display:block!important}.table-scroll{overflow:visible}.table-scroll table{min-width:0;font-size:9pt}a{color:#111;text-decoration:none}.footer{margin-top:15px}}
+
+/* VINTAGE COMIC PRINT SYSTEM — restrained ink, paper and faded colour */
+:root{
+ color-scheme:light;
+ --bg:#e9e1cf;--panel:#f5efdf;--panel2:#e8dfca;--text:#292a29;--muted:#6e6a60;
+ --line:#45423b;--accent:#a45f4e;--accentText:#fff8e9;--danger:#98584f;
+ --shadow:3px 3px 0 #292a2920;
+}
+:root[data-theme=light]{
+ color-scheme:light;--bg:#e9e1cf;--panel:#f5efdf;--panel2:#e8dfca;--text:#292a29;
+ --muted:#6e6a60;--line:#45423b;--accent:#a45f4e;--accentText:#fff8e9;--danger:#98584f;
+ --shadow:3px 3px 0 #292a2920;
+}
+:root[data-theme=dark]{
+ color-scheme:dark;--bg:#262724;--panel:#32332f;--panel2:#3b3b35;--text:#eee7d7;
+ --muted:#b6ad9b;--line:#777064;--accent:#bd8870;--accentText:#211f1b;--danger:#c58c7d;
+ --shadow:3px 3px 0 #0005;
+}
+body{background-color:var(--bg)!important;background-image:radial-gradient(#756d5c20 .7px,transparent .7px)!important;background-size:7px 7px!important;color:var(--text)!important;font-family:Georgia,"Times New Roman",serif!important}
+header{background:var(--bg)!important;border-bottom:2px solid var(--line)!important}
+.wrap,.app{max-width:1080px}
+.hero,.metric,.exercise,.notes,.timer,.sec,.banner,.note,.metric,.tabs,.tab,.card,.panel{
+ border:2px solid var(--line)!important;border-radius:3px!important;box-shadow:var(--shadow)!important;
+}
+.hero{position:relative;background:var(--panel)!important;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-12px;top:-18px;width:150px;height:150px;opacity:.12;pointer-events:none;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:6px 6px;transform:rotate(8deg)}
+h1,h2,h3,.brand,.eyebrow,.name{font-family:Georgia,"Times New Roman",serif!important;letter-spacing:.015em}
+h1{text-transform:uppercase;letter-spacing:.035em!important}
+.eyebrow,.brand{color:var(--accent)!important;font-weight:800!important;letter-spacing:.13em!important}
+.btn,.tab,.preset,.log-toggle{border:2px solid var(--line)!important;border-radius:3px!important;background:var(--panel2)!important;color:var(--text)!important;box-shadow:2px 2px 0 #292a2920}
+.btn.primary,.tab.active,.preset.active{background:#b9b09a!important;color:#292a29!important;border-color:var(--line)!important}
+table{border-collapse:separate!important;border-spacing:0!important;border:2px solid var(--line)!important;background:var(--panel)!important}
+th{background:#d8cdb5!important;color:#292a29!important;text-transform:uppercase;letter-spacing:.06em;font-size:.78rem}
+:root[data-theme=dark] th{background:#555044!important;color:#f1eadb!important}
+td,th{border-bottom:1px solid var(--line)!important}
+tr:nth-child(even) td{background:color-mix(in srgb,var(--panel2) 45%,transparent)!important}
+a{color:#8c5145!important;text-decoration-thickness:1px;text-underline-offset:3px}
+:root[data-theme=dark] a{color:#d5a38d!important}
+blockquote{border-left:4px solid var(--accent);background:var(--panel2);padding:12px 16px}
+.chip,.pill,.tag,.meta span{background:var(--panel2)!important;color:var(--text)!important;border:1px solid var(--line)!important;border-radius:2px!important}
+.sec{background:var(--panel)!important;padding:18px!important;margin:18px 0!important}
+.sec h2{border-bottom:2px solid var(--line);padding-bottom:8px}
+.coach-cue-row td{background:#e8dfca!important;color:#36332e!important;padding:10px 12px!important;font-size:.9rem}
+:root[data-theme=dark] .coach-cue-row td{background:#454239!important;color:#eee7d7!important}
+.coach-cue{display:flex;gap:8px;align-items:flex-start}
+.coach-cue b{color:var(--accent);white-space:nowrap;text-transform:uppercase;font-size:.72rem;letter-spacing:.08em}
+.comic-stamp{display:inline-block;border:2px solid var(--line);padding:3px 8px;transform:rotate(-2deg);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:bold}
+.exercise .cue-panel{margin-top:9px;padding:8px 10px;background:var(--panel2);border-left:3px solid var(--accent);font-size:13px;color:var(--muted)}
+.footer{color:var(--muted)!important}
+input,textarea{background:var(--panel)!important;color:var(--text)!important;border:1px solid var(--line)!important;border-radius:2px!important}
+@media print{
+ :root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#fff;--panel:#fff;--panel2:#f1eee6;--text:#222;--muted:#555;--line:#555;--accent:#805044}
+ body{background:#fff!important;background-image:none!important;color:#222!important}
+ .hero,.metric,.exercise,.notes,.timer,.sec,.banner,.note{box-shadow:none!important;break-inside:avoid}
+ .coach-cue-row td{background:#f1eee6!important;color:#222!important}
+}
+
 </style></head>
 <body><header><div class="wrap top"><div class="brand">COACHING CLIENT GUIDE</div><div class="tools"><button class="btn" id="theme">Light / Dark</button><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div></div></header>
 <main class="wrap"><div class="hero"><div class="eyebrow">Client programme</div><h1 id="pageTitle"></h1><p id="intro"></p><div class="meta" id="metadata"></div></div><div class="tabs" id="tabs"></div><div id="content"></div>
@@ -46,4 +103,39 @@ $("#csv").addEventListener("click",()=>{const rows=[["Log ID","Set","Load","Reps
 $("#clear").addEventListener("click",()=>{if(confirm("Delete all saved logs and checklist progress for this guide?")){localStorage.removeItem(KEY);localStorage.removeItem(CHECK_KEY);location.reload();}});
 let duration=90,left=90,clockTimer=null,endAt=null;const clock=$("#clock");function showClock(){clock.textContent=String(Math.floor(left/60)).padStart(2,"0")+":"+String(left%60).padStart(2,"0");}function stopClock(){clearInterval(clockTimer);clockTimer=null;endAt=null;}function beep(){try{const C=window.AudioContext||window.webkitAudioContext,c=new C(),o=c.createOscillator(),g=c.createGain();o.frequency.value=660;g.gain.setValueAtTime(.001,c.currentTime);g.gain.exponentialRampToValueAtTime(.1,c.currentTime+.03);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+.3);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.31);}catch(e){}}
 $("#start").addEventListener("click",()=>{if(clockTimer)return;if(left<=0)left=duration;endAt=Date.now()+left*1000;$("#timerStatus").textContent="Running";clockTimer=setInterval(()=>{left=Math.max(0,Math.ceil((endAt-Date.now())/1000));showClock();if(!left){stopClock();$("#timerStatus").textContent="Rest complete";beep();}},250);});$("#pause").addEventListener("click",()=>{if(!clockTimer)return;left=Math.max(0,Math.ceil((endAt-Date.now())/1000));stopClock();showClock();$("#timerStatus").textContent="Paused";});$("#resetTimer").addEventListener("click",()=>{stopClock();left=duration;showClock();$("#timerStatus").textContent="Ready";});document.querySelectorAll(".preset").forEach(b=>b.addEventListener("click",()=>{stopClock();duration=left=Number(b.dataset.sec);document.querySelectorAll(".preset").forEach(x=>x.classList.toggle("active",x===b));showClock();$("#timerStatus").textContent="Preset selected";}));showClock();
-</script></body></html>
+</script>
+<script>
+(function(){
+ const cueRules=[["leg press|pendulum squat|goblet squat","i","Brace your trunk, keep your whole foot planted and let your knees track in line with your toes. Use only a depth you can control without your lower back or hips lifting."],["leg extension","i","Line your knee with the machine pivot. Extend smoothly, pause briefly, then lower under control; do not let the stack drop."],["leg curl","i","Set the pad just above your heels, keep your hips still and curl smoothly. Control the return instead of letting the weight pull you back."],["hip thrust","i","Keep ribs down and chin gently tucked. Drive through the feet, finish with a glute squeeze and avoid arching your lower back."],["hip abduction","i","Keep your pelvis steady. Open the knees smoothly, pause without bouncing, then return slowly."],["romanian deadlift|rdl","i","Keep a soft knee bend, push hips back and keep the load close to your legs. Stop at a comfortable hamstring stretch before your back rounds."],["step.?up","i","Choose a step height you can control. Drive through the working foot and avoid bouncing off the trailing leg."],["calf raise","i","Use a comfortable full range: lower the heel with control, rise onto the toes and pause briefly. Avoid bouncing."],["lat pulldown|pulldown","i","Start with shoulders set down. Pull your elbows toward your sides and guide the handle to a comfortable upper-chest height without swinging."],["row|t.?bar","i","Keep your torso stable and pull your elbows back. Pause briefly, then reach forward under control without shrugging."],["reverse fly|rear.?delt|pec deck","i","Keep a soft bend in the elbows. Move from the shoulders, open the arms without shrugging and return slowly."],["lateral raise","i","Lead with the elbows and raise in a comfortable arc. Keep the torso still; stop before you need to swing."],["shoulder press","i","Keep your back supported and wrists stacked over elbows. Press in a pain-free path without forcing the lockout."],["chest press|incline chest press","i","Set the handles around mid-chest, keep shoulder blades supported and press smoothly. Do not force an extra-deep stretch."],["chest fly|pec deck","i","Keep a soft elbow bend and bring the arms together in a controlled arc. Use a comfortable stretch; do not chase range by pulling the shoulders forward."],["biceps curl|cable curl","i","Keep upper arms quiet, curl without swinging and lower slowly until the elbow is comfortably extended."],["triceps|pushdown|dip","i","Keep upper arms steady and extend the elbows smoothly. Avoid leaning bodyweight into the movement or forcing a painful stretch."],["calf","i","Move through a controlled stretch and contraction; avoid bouncing at the bottom."],["abs|crunch","i","Curl the rib cage toward the pelvis while keeping the hips steady. Exhale through the contraction and avoid pulling on the neck."]];
+ function cueFor(name){for(const [source,flags,cue] of cueRules){if(new RegExp(source,flags).test(name))return cue;}return "Set the machine to fit your body, brace gently and use a smooth, pain-free range. Keep the same technique on every rep; reduce the load if you need momentum.";}
+ document.querySelectorAll("#content table").forEach(table=>{
+   const heads=[...table.querySelectorAll("thead th")].map(x=>x.textContent.trim().toLowerCase());
+   const exerciseIndex=heads.findIndex(x=>/exercise|exercice/.test(x));
+   if(exerciseIndex<0)return;
+   const rows=[...table.querySelectorAll("tbody tr")];
+   rows.forEach(row=>{
+     if(row.classList.contains("coach-cue-row"))return;
+     const cells=[...row.children]; if(cells.length!==heads.length+1 && cells.length!==heads.length)return;
+     const name=(cells[exerciseIndex]?.textContent||"").trim();if(!name||/^[-—]+$/.test(name))return;
+     const cueCell=cells.find((c,i)=>i!==exerciseIndex&&/cue|form/i.test(heads[i]||""));
+     if(cueCell&&cueCell.textContent.trim())return;
+     const cueRow=document.createElement("tr");cueRow.className="coach-cue-row";
+     const td=document.createElement("td");td.colSpan=Math.max(1,cells.length);
+     const wrap=document.createElement("div");wrap.className="coach-cue";
+     const label=document.createElement("b");label.textContent="Coach's cue";
+     const body=document.createElement("span");body.textContent=cueFor(name);
+     wrap.append(label,body);td.append(wrap);cueRow.append(td);row.after(cueRow);
+   });
+ });
+ document.querySelectorAll(".exercise").forEach(card=>{
+   if(card.querySelector(".cue-panel"))return;
+   const name=card.querySelector(".name")?.textContent?.trim();if(!name)return;
+   const panel=document.createElement("div");panel.className="cue-panel";
+   const label=document.createElement("strong");label.textContent="FORM NOTE · ";
+   panel.append(label,document.createTextNode(cueFor(name)));
+   card.querySelector("div")?.append(panel);
+ });
+ document.querySelectorAll(".hero .eyebrow,.eyebrow").forEach((el,i)=>{if(i===0&&!el.querySelector(".comic-stamp")){const stamp=document.createElement("span");stamp.className="comic-stamp";stamp.textContent="FIELD EDITION";stamp.style.marginLeft="10px";el.append(stamp);}});
+})();
+</script>
+</body></html>
