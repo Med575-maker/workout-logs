@@ -72,6 +72,39 @@ input,textarea{background:var(--panel)!important;color:var(--text)!important;bor
  .coach-cue-row td{background:#f1eee6!important;color:#222!important}
 }
 
+
+/* FEMININE FIELD EDITION — muted rose, mauve and warm paper */
+:root{
+ --bg:#eee4df;--panel:#faf3ed;--panel2:#eadbd6;--text:#342d2d;--muted:#796968;
+ --line:#695653;--accent:#a66f78;--accentText:#fff8f3;--danger:#9a6269;
+ --shadow:3px 3px 0 #59434620;
+}
+:root[data-theme=light]{
+ color-scheme:light;--bg:#eee4df;--panel:#faf3ed;--panel2:#eadbd6;--text:#342d2d;
+ --muted:#796968;--line:#695653;--accent:#a66f78;--accentText:#fff8f3;--danger:#9a6269;
+ --shadow:3px 3px 0 #59434620;
+}
+:root[data-theme=dark]{
+ color-scheme:dark;--bg:#292526;--panel:#383031;--panel2:#45393b;--text:#f0e5df;
+ --muted:#c0aaa7;--line:#806b6b;--accent:#c18d96;--accentText:#2a2022;--danger:#d19aa0;
+ --shadow:3px 3px 0 #0005;
+}
+.hero:after{background-image:radial-gradient(#a66f78 1px,transparent 1px);opacity:.13}
+.eyebrow,.brand{color:var(--accent)!important}
+.btn.primary,.tab.active,.preset.active{background:#d5b2b2!important;color:#382c2d!important;border-color:var(--line)!important}
+:root[data-theme=dark] .btn.primary,:root[data-theme=dark] .tab.active,:root[data-theme=dark] .preset.active{background:#98747a!important;color:#fff4ef!important}
+th{background:#e3d0ca!important;color:#3c3030!important}
+:root[data-theme=dark] th{background:#5a484b!important;color:#f0e5df!important}
+a{color:#925d68!important}
+:root[data-theme=dark] a{color:#d5a0a8!important}
+.coach-cue-row td{background:#eee0da!important;color:#3c3030!important}
+:root[data-theme=dark] .coach-cue-row td{background:#4b3d3f!important;color:#f0e5df!important}
+.comic-stamp{color:var(--accent)!important}
+@media print{
+ :root,:root[data-theme=dark],:root[data-theme=light]{--bg:#fff;--panel:#fff;--panel2:#f5eeeb;--text:#222;--muted:#555;--line:#695653;--accent:#95616b}
+ .coach-cue-row td{background:#f5eeeb!important;color:#222!important}
+}
+
 </style></head>
 <body><header><div class="wrap top"><div class="brand">COACHING CLIENT GUIDE</div><div class="tools"><button class="btn" id="theme">Light / Dark</button><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div></div></header>
 <main class="wrap"><div class="hero"><div class="eyebrow">Client programme</div><h1 id="pageTitle"></h1><p id="intro"></p><div class="meta" id="metadata"></div></div><div class="tabs" id="tabs"></div><div id="content"></div>
