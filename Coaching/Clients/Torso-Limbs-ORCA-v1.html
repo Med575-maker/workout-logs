@@ -60,6 +60,55 @@ input,textarea{background:var(--panel)!important;color:var(--text)!important;bor
  .coach-cue-row td{background:#f1eee6!important;color:#222!important}
 }
 
+
+/* MOBILE FULL-WIDTH LAYOUT — fit content to the device viewport */
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+body{-webkit-text-size-adjust:100%;overflow-wrap:anywhere}
+.wrap,main,.app,.container,.content,.page,.shell{width:100%;max-width:100%;min-width:0}
+img,video,svg,canvas,iframe{max-width:100%}
+h1,h2,h3,h4,p,li,td,th,a,button{overflow-wrap:anywhere;word-break:normal}
+@media(max-width:700px){
+ .wrap{padding-left:12px!important;padding-right:12px!important}
+ main{padding-top:18px!important;padding-bottom:32px!important}
+ .app{padding:14px 12px 34px!important}
+ .hero{padding:16px 0 18px!important;margin-bottom:16px!important}
+ h1{font-size:clamp(25px,8vw,38px)!important;line-height:1.08!important}
+ h2{font-size:clamp(20px,6vw,26px)!important}
+ .section,.sec,.panel,.card,.exercise,.notes,.metric{width:100%;max-width:100%;min-width:0;padding:13px!important;margin:10px 0!important}
+ .section-title{flex-wrap:wrap}
+ .top{width:100%;flex-wrap:wrap;align-items:center!important;gap:8px!important}
+ .brand{max-width:100%;font-size:10px!important}
+ .tools{max-width:100%;gap:6px!important}
+ .btn,.tab,.preset{max-width:100%;white-space:normal}
+ .tabs{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain}
+ .metrics{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .notegrid{grid-template-columns:minmax(0,1fr)!important}
+ #sessions,.session{width:100%;max-width:100%;min-width:0}
+ .table-scroll{width:100%;max-width:100%;min-width:0;overflow:visible!important;border:0!important;border-radius:0!important}
+ .table-scroll table,table{width:100%!important;min-width:0!important;max-width:100%!important;table-layout:fixed}
+ .table-scroll table{margin:0!important}
+ .table-scroll thead,table thead{display:none!important}
+ .table-scroll tbody,table tbody{display:block;width:100%}
+ .table-scroll tbody tr,table tbody tr{display:block;width:100%;min-width:0;margin:10px 0;padding:8px 10px;background:var(--panel)!important;border:1.5px solid var(--line)!important;box-shadow:2px 2px 0 #292a2918}
+ .table-scroll tbody td,table tbody td{display:grid;grid-template-columns:minmax(78px,30%) minmax(0,1fr);gap:8px;width:100%;min-width:0;padding:8px 2px!important;border-bottom:1px solid var(--line)!important;align-items:start}
+ .table-scroll tbody td:last-child,table tbody td:last-child{border-bottom:0!important}
+ .table-scroll tbody td:before,table tbody td:before{content:attr(data-label);font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+ .coach-cue-row td{display:block!important}
+ .coach-cue-row td:before{content:none!important}
+ .coach-cue{display:block}
+ .coach-cue b{display:block;margin-bottom:4px}
+ .exercise-log{min-width:0;padding:7px!important}
+ .setline{grid-template-columns:22px repeat(3,minmax(0,1fr)) 20px!important;gap:3px!important}
+ .setline input:not([type=checkbox]){min-width:0;width:100%;padding:6px 2px!important;font-size:11px!important}
+ .timerrow{align-items:flex-start}
+ .footer{overflow-wrap:anywhere}
+}
+@media(max-width:380px){
+ .table-scroll tbody td,table tbody td{grid-template-columns:minmax(66px,27%) minmax(0,1fr);gap:6px}
+ .section,.sec,.panel,.card,.exercise,.notes,.metric{padding:11px!important}
+ .btn{padding:6px 7px!important;font-size:10px!important}
+}
+
 </style></head><body><div class="app">
 <header class="top"><div class="brand">◈ ORCA TRAINING SYSTEM</div><button class="btn" onclick="window.print()">Print / Save PDF</button></header>
 <section class="hero"><div class="eyebrow">Active training split · revision 2</div><h1>Torso <span style="color:#c4b5fd">/</span> Limbs</h1><p>Four focused sessions. Low-volume prescriptions, clear exercise order, and a dark violet training interface.</p><div class="pills"><span class="pill">ORCA v1</span><span class="pill">4 sessions</span><span class="pill">6–10 rep focus</span><span class="pill">Updated 24 Dec 2026</span></div></section>
