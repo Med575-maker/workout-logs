@@ -154,6 +154,67 @@ h1,h2,h3,h4,p,li,td,th,a,button{overflow-wrap:anywhere;word-break:normal}
  .btn{padding:6px 7px!important;font-size:10px!important}
 }
 
+
+/* QUIET MOBILE EDITION — softer structure, fewer boxes */
+:root{
+ --line:#b9aaa2;
+ --shadow:none;
+}
+:root[data-theme=light]{
+ --line:#cbbab2;
+ --shadow:none;
+}
+:root[data-theme=dark]{
+ --line:#65595a;
+ --shadow:none;
+}
+.hero,.metric,.exercise,.notes,.timer,.sec,.banner,.note,.tabs,.tab,.card,.panel{
+ box-shadow:none!important;
+ border:1px solid var(--line)!important;
+ border-radius:10px!important;
+}
+.section{
+ border:1px solid var(--line)!important;
+ border-radius:12px!important;
+ box-shadow:none!important;
+}
+.btn,.tab,.preset,.log-toggle{
+ box-shadow:none!important;
+ border:1px solid var(--line)!important;
+ border-radius:8px!important;
+}
+table{border:0!important;background:transparent!important}
+th,td{border-bottom:1px solid color-mix(in srgb,var(--line) 55%,transparent)!important}
+@media(max-width:700px){
+ .section{padding:14px!important}
+ .table-scroll{border:0!important}
+ .table-scroll tbody tr,table tbody tr{
+   border:0!important;
+   border-bottom:1px solid color-mix(in srgb,var(--line) 65%,transparent)!important;
+   box-shadow:none!important;
+   border-radius:0!important;
+   background:transparent!important;
+   margin:8px 0!important;
+   padding:5px 2px!important;
+ }
+ .table-scroll tbody td,table tbody td{
+   border-bottom:1px solid color-mix(in srgb,var(--line) 38%,transparent)!important;
+   padding:8px 2px!important;
+ }
+ .table-scroll tbody td:last-child,table tbody td:last-child{border-bottom:0!important}
+ .exercise-log{
+   background:color-mix(in srgb,var(--panel2) 55%,transparent)!important;
+   border:0!important;
+   border-radius:8px!important;
+   padding:8px!important;
+ }
+ .log-toggle{border:0!important;background:transparent!important;padding:5px 0!important}
+ .btn,.tab,.preset{border-radius:8px!important}
+}
+@media print{
+ .section,.hero,.table-scroll tbody tr{box-shadow:none!important}
+}
+
 </style></head>
 <body><header><div class="wrap top"><div class="brand">COACHING CLIENT GUIDE</div><div class="tools"><button class="btn" id="theme">Light / Dark</button><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div></div></header>
 <main class="wrap"><div class="hero"><div class="eyebrow">Client programme</div><h1 id="pageTitle"></h1><p id="intro"></p><div class="meta" id="metadata"></div></div><div class="tabs" id="tabs"></div><div id="content"></div>
