@@ -235,6 +235,10 @@ th,td{border-left:0!important;border-right:0!important}
  .table-scroll tbody td,table tbody td{border-bottom:1px solid color-mix(in srgb,var(--line) 28%,transparent)!important;padding:8px 0!important}
 }
 
+
+/* SUBTLE DARKER PALETTE — preserve dusty-rose identity */
+:root{--bg:#dfd1cc!important;--panel:#eee1dc!important;--panel2:#d9c5c1!important;--line:#80666a!important}
+:root[data-theme=dark]{--bg:#242022!important;--panel:#30292c!important;--panel2:#3b3035!important;--line:#66535a!important}
 </style></head>
 <body><header><div class="wrap top"><div class="brand">COACHING CLIENT GUIDE</div><div class="tools"><button class="btn" id="theme">Light / Dark</button><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div></div></header>
 <main class="wrap"><div class="hero"><div class="eyebrow">Client programme</div><h1 id="pageTitle"></h1><p id="intro"></p><div class="meta" id="metadata"></div></div><div class="tabs" id="tabs"></div><div id="content"></div>
