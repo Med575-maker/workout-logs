@@ -207,6 +207,44 @@ th,td{border-color:color-mix(in srgb,var(--line,#b8aaa3) 45%,transparent)!import
 /* SUBTLE DARKER PALETTE — preserve warm muted identity */
 :root{--bg:#ddd4c2!important;--panel:#eee5d3!important;--panel2:#d9cdb9!important;--line:#756b5e!important}
 :root[data-theme=dark]{--bg:#20231f!important;--panel:#2a2e28!important;--panel2:#353a32!important;--line:#596052!important}
+
+/* ROGUE-STYLE CLEAN READING UPDATE — consistent across client programs */
+:root{--shadow:none!important}
+.hero,.metric,.exercise,.notes,.timer,.sec,.banner,.note,.tabs,.tab,.card,.panel,.section,.notegrid,.session,.session-card,.day-card,.workout-card{
+ box-shadow:none!important;
+}
+.hero,.metric,.exercise,.notes,.timer,.sec,.banner,.note,.card,.panel,.section,.notegrid,.session,.session-card,.day-card,.workout-card{
+ border:0!important;
+ outline:0!important;
+}
+.hero:after,.comic-stamp{display:none!important}
+.sec h2,.section h2{border-bottom:0!important}
+.chip,.pill,.tag,.meta span,.num{
+ border:0!important;border-radius:999px!important;box-shadow:none!important;
+}
+.btn,.tab,.preset,.log-toggle,button{
+ box-shadow:none!important;
+ border:1px solid color-mix(in srgb,var(--line,#756b5e) 55%,transparent)!important;
+ border-radius:9px!important;
+}
+table,.table-scroll{border:0!important;box-shadow:none!important}
+th,td{border-left:0!important;border-right:0!important}
+@media(max-width:700px){
+ .hero,.metric,.exercise,.notes,.timer,.sec,.banner,.note,.panel,.card,.section,.session,.session-card,.day-card,.workout-card{
+  padding:12px 0!important;margin:12px 0!important;
+ }
+ .table-scroll tbody tr,table tbody tr{
+  border:0!important;border-bottom:1px solid color-mix(in srgb,var(--line,#756b5e) 48%,transparent)!important;
+  box-shadow:none!important;border-radius:0!important;background:transparent!important;
+  margin:8px 0!important;padding:5px 0!important;
+ }
+ .table-scroll tbody td,table tbody td{
+  border-bottom:1px solid color-mix(in srgb,var(--line,#756b5e) 28%,transparent)!important;
+  padding:8px 0!important;
+ }
+ .table-scroll tbody td:last-child,table tbody td:last-child{border-bottom:0!important}
+ .exercise-log,.log-sets{box-shadow:none!important;border:0!important;border-radius:8px!important}
+}
 </style></head>
 <body><header><div class="wrap top"><div class="brand">COACHING CLIENT GUIDE</div><div class="tools"><button class="btn" id="theme">Light / Dark</button><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div></div></header>
 <main class="wrap"><div class="hero"><div class="eyebrow">Client programme</div><h1 id="pageTitle"></h1><p id="intro"></p><div class="meta" id="metadata"></div></div><div class="tabs" id="tabs"></div><div id="content"></div>
