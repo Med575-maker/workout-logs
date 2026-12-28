@@ -215,6 +215,26 @@ th,td{border-bottom:1px solid color-mix(in srgb,var(--line) 55%,transparent)!imp
  .section,.hero,.table-scroll tbody tr{box-shadow:none!important}
 }
 
+
+
+/* FINAL CLEAN READING OVERRIDE — all screen sizes */
+:root{--line:#d8c9c3!important;--shadow:none!important}
+:root[data-theme=dark]{--line:#514649!important;--shadow:none!important}
+.hero,.metric,.exercise,.notes,.timer,.sec,.banner,.note,.tabs,.tab,.card,.panel,.section{
+ box-shadow:none!important;border:0!important;outline:0!important
+}
+.hero:after,.comic-stamp{display:none!important}
+.sec h2,.section h2{border-bottom:0!important}
+.chip,.pill,.tag,.meta span{border:0!important;border-radius:999px!important;box-shadow:none!important}
+.btn,.tab,.preset,.log-toggle{box-shadow:none!important;border:1px solid color-mix(in srgb,var(--line) 65%,transparent)!important;border-radius:9px!important}
+table,.table-scroll{border:0!important;box-shadow:none!important}
+th,td{border-left:0!important;border-right:0!important}
+@media(max-width:700px){
+ .section,.sec,.panel,.card,.exercise,.notes,.metric{padding:12px 0!important;margin:12px 0!important}
+ .table-scroll tbody tr,table tbody tr{border:0!important;border-bottom:1px solid color-mix(in srgb,var(--line) 55%,transparent)!important;box-shadow:none!important;border-radius:0!important;background:transparent!important;margin:8px 0!important;padding:5px 0!important}
+ .table-scroll tbody td,table tbody td{border-bottom:1px solid color-mix(in srgb,var(--line) 28%,transparent)!important;padding:8px 0!important}
+}
+
 </style></head>
 <body><header><div class="wrap top"><div class="brand">COACHING CLIENT GUIDE</div><div class="tools"><button class="btn" id="theme">Light / Dark</button><button class="btn primary" onclick="window.print()">Print / Save PDF</button></div></div></header>
 <main class="wrap"><div class="hero"><div class="eyebrow">Client programme</div><h1 id="pageTitle"></h1><p id="intro"></p><div class="meta" id="metadata"></div></div><div class="tabs" id="tabs"></div><div id="content"></div>
